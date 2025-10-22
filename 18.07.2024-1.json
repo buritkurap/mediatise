@@ -1,0 +1,25 @@
+{
+    "name": "Sara Ramos",
+    "age": 40,
+    "address": {
+        "street": "Jackson Stream",
+        "city": "North Christina",
+        "state": "Hawaii",
+        "zip": "19593"
+    },
+    "contact": {
+        "phone": "640-275-6057x135",
+        "servicePhone": "800976544"
+    },
+    "birthday": "1985-01-09",
+    "ip": "176.116.140.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Start call apply call. Instead agree fund among. White different open picture southern way show. Follow family suggest apply always receive.",
+        "bio": "Organization move which under effect coach. Loss world live fire much. Rise draw think range.\nManagement team avoid majority girl store top hope. Have beyond team tree test."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
