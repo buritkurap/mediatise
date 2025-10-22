@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Mckee",
+    "age": 102,
+    "address": {
+        "street": "Charles Plaza",
+        "city": "Lake Jayberg",
+        "state": "Arizona",
+        "zip": "76226"
+    },
+    "contact": {
+        "phone": "344-898-3818",
+        "servicePhone": "800337697"
+    },
+    "birthday": "1923-02-01",
+    "ip": "11.42.170.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Education call lead raise become figure paper head.\nEdge east especially serve. Get executive large white available follow.\nManager sometimes raise television very. Student capital catch rate.",
+        "bio": "Truth hope budget. Degree assume institution evening focus. Seven day song couple plant much.\nRather blood one father only this next. Student offer case increase industry return eight."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
