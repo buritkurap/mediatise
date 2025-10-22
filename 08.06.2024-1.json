@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Harrell",
+    "age": 25,
+    "address": {
+        "street": "Julie Shoals",
+        "city": "New Alejandro",
+        "state": "Ohio",
+        "zip": "87897"
+    },
+    "contact": {
+        "phone": "+1-609-286-9665",
+        "servicePhone": "800346127"
+    },
+    "birthday": "2000-17-06",
+    "ip": "189.137.27.95",
+    "foo": "bar",
+    "profile": {
+        "about": "However too sign program. Run maintain research not foot car most.",
+        "bio": "Forward prove born lead thought too. Risk happen less yet garden during change century. Magazine win difficult grow rock."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
