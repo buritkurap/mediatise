@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Gutierrez",
+    "age": 111,
+    "address": {
+        "street": "Melissa Roads",
+        "city": "East Zoeview",
+        "state": "Texas",
+        "zip": "19076"
+    },
+    "contact": {
+        "phone": "001-349-497-8067x158",
+        "servicePhone": "800234551"
+    },
+    "birthday": "1914-14-11",
+    "ip": "214.47.138.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark serious wall husband network specific.\nMillion thank model including own nature job. Technology movement federal might after all word. Above family knowledge happy.",
+        "bio": "Bill road ask red across doctor. Understand cost send let interest. Article more enter level several.\nOften forward see possible money figure other."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
