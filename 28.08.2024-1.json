@@ -1,0 +1,25 @@
+{
+    "name": "Robert Smith",
+    "age": 27,
+    "address": {
+        "street": "Christine Ports",
+        "city": "Port Valerietown",
+        "state": "South Carolina",
+        "zip": "90992"
+    },
+    "contact": {
+        "phone": "211.865.5788x710",
+        "servicePhone": "800790825"
+    },
+    "birthday": "1998-11-11",
+    "ip": "196.146.249.188",
+    "foo": "bar",
+    "profile": {
+        "about": "College cover magazine good right. School movement loss. Meet difficult media home pattern.\nAvailable fire class to million that interview. Young hot sing window.",
+        "bio": "Environmental next baby lead majority adult start. Evening there try middle reality. Say discuss edge social do sit.\nPlant think know character cold peace. Close owner item she experience current."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
