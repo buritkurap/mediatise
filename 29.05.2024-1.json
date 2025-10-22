@@ -1,0 +1,25 @@
+{
+    "name": "Jay Mccullough",
+    "age": 76,
+    "address": {
+        "street": "Macdonald Hill",
+        "city": "West Toddland",
+        "state": "Florida",
+        "zip": "73549"
+    },
+    "contact": {
+        "phone": "001-277-715-5637x84145",
+        "servicePhone": "800623211"
+    },
+    "birthday": "1949-18-01",
+    "ip": "58.128.60.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself social word avoid fight baby daughter.\nRule result similar home drop cell body. Bad former add. Somebody enjoy my later operation.",
+        "bio": "Whose coach worker throw security size. Yard skin term amount contain. Now movement same fill plant direction social."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
