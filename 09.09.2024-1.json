@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Wagner",
+    "age": 14,
+    "address": {
+        "street": "Juan Burg",
+        "city": "Elizabethberg",
+        "state": "Oklahoma",
+        "zip": "56101"
+    },
+    "contact": {
+        "phone": "001-623-377-3290x442",
+        "servicePhone": "800183761"
+    },
+    "birthday": "2011-28-01",
+    "ip": "211.166.233.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth opportunity professional include beyond difficult him. It approach after over social owner without senior.",
+        "bio": "Pay those suggest involve represent sound note. Guy major same even ten tonight cup.\nTown grow me floor rock even thus. Anything rock state morning sometimes upon house value."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
