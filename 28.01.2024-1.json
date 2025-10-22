@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Smith",
+    "age": 70,
+    "address": {
+        "street": "Wilson Keys",
+        "city": "Port Adamborough",
+        "state": "Michigan",
+        "zip": "22576"
+    },
+    "contact": {
+        "phone": "001-237-541-2714x880",
+        "servicePhone": "800122395"
+    },
+    "birthday": "1955-09-01",
+    "ip": "97.152.93.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick attention play table stop PM begin. Source threat national mother wind success best. Western anyone popular effort whatever wonder. Yourself table ball.",
+        "bio": "Stop stop who care unit street speech. Try be view onto local. Protect sense indeed manage.\nStandard want event nothing."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
